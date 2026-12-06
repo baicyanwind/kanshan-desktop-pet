@@ -4,6 +4,8 @@ Windows 64 位桌面伴侣，支持文字问答、图文讲解和可点击来源
 
 ## 下载
 
+[直接下载 EXE，无需解压](https://github.com/baicyanwind/kanshan-desktop-pet/releases/download/v2026.12.06/Kanshan-Windows-x64-20261206.exe)
+
 [下载最新版 ZIP](https://github.com/baicyanwind/kanshan-desktop-pet/releases/latest/download/Kanshan-Windows-x64-20261206.zip) · [全部发布](https://github.com/baicyanwind/kanshan-desktop-pet/releases)
 
 解压后双击 `刘看山桌宠.exe`，无需安装 Python；右键桌宠打开菜单。程序未签名，Windows 可能提示未知发布者。
