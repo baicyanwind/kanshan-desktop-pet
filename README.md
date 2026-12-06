@@ -1,13 +1,11 @@
 # 刘看山桌宠
 
 <!-- kanshan-video-release -->
-## 图文与20秒视频版
+## 知乎全景桌宠——刘看山
 
-[下载 Windows 64位便携 ZIP](https://github.com/baicyanwind/kanshan-desktop-pet/releases/download/v2026.12.07/Kanshan-Windows-x64-20261207.zip) · [发行说明](https://github.com/baicyanwind/kanshan-desktop-pet/releases/tag/v2026.12.07)
+[直接下载 Windows 单文件 EXE](https://github.com/baicyanwind/kanshan-desktop-pet/releases/download/v2026.12.07/Kanshan-Windows-x64-20261207.exe) · [发布说明](https://github.com/baicyanwind/kanshan-desktop-pet/releases/tag/v2026.12.07)
 
-解压后运行 `刘看山桌宠.exe`，保留 `_internal` 文件夹。支持图文和20秒方形有声视频、页内播放与本地重播。这是作者授权公开的内置文字、生图、知乎和视频接口版，调用消耗作者额度；接口可用性可能变化。客户端内置密钥可被提取。本次完成离线、真实Tk和本地合成片验收，尚未验证真实供应商成片及听感。
-
-以下为早期内置接口版说明，旧版仍可从对应发行下载。
+下载 EXE 后双击运行，无需解压或另配 `_internal`，首次启动可能稍慢。支持文字、图文和约20秒有声视频讲解；当前体验包内置服务连接，使用时需要联网。
 
 <!-- /kanshan-video-release -->
 
